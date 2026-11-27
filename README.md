@@ -28,7 +28,7 @@
 
 <br />
 
-## 📖 The Story & Inspiration
+## The Story & Inspiration
 
 > *"Maya studies harder than anyone in her class. She read the biology chapter four times, highlighted every second sentence, and went to bed confident. The next day, she scored a 54%. When her mother asked what happened, Maya said the nine words every student knows: **'I knew it yesterday. It just… went away.'**"*
 
@@ -40,7 +40,7 @@ In 1885, German psychologist Hermann Ebbinghaus proved that the human brain disc
 
 ---
 
-## ⚡ Key Highlights & Benchmarks
+## Key Highlights & Benchmarks
 
 | Metric | Traditional Methods | Standard AI Wrappers | **Aether Multi-Agent OS** |
 |---|---|---|---|
@@ -53,7 +53,7 @@ In 1885, German psychologist Hermann Ebbinghaus proved that the human brain disc
 
 ---
 
-## 🧠 The 5-in-1 Active Study Suite
+## The 5-in-1 Active Study Suite
 
 ```
   ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -90,7 +90,7 @@ In 1885, German psychologist Hermann Ebbinghaus proved that the human brain disc
 
 ---
 
-## 🏗️ Multi-Agent System Architecture
+## Multi-Agent System Architecture
 
 Aether's backend operates on a stateful **LangGraph Supervisor Pattern** coordinating **10 specialized agents** over a shared, typed `MasteryState`:
 
@@ -124,7 +124,7 @@ flowchart TD
 
 ---
 
-### 🤖 The 10 Specialized Agents
+### The 10 Specialized Agents
 
 | # | Agent | File | Primary Model | Function & Responsibility |
 |---|---|---|---|---|
@@ -141,7 +141,7 @@ flowchart TD
 
 ---
 
-## 🔬 Learning Science & Mathematical Formulations
+## Learning Science & Mathematical Formulations
 
 ### 1. SuperMemo SM-2 Spaced Repetition Algorithm
 Aether tracks the exact memory half-life of every concept in the knowledge DAG using the SuperMemo SM-2 algorithm:
@@ -183,7 +183,7 @@ When a learner fails a concept ($q < 3$), standard tutoring systems repeat the s
 
 ---
 
-## 💻 Tech Stack & Infrastructure
+## Tech Stack & Infrastructure
 
 ```
 ┌───────────────────────────────────────────────────────────────────────────────┐
@@ -208,7 +208,7 @@ When a learner fails a concept ($q < 3$), standard tutoring systems repeat the s
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```
 Aether/
@@ -254,7 +254,7 @@ Aether/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Prerequisites
 - **Node.js** `v18.18+` or `v20+`
@@ -346,7 +346,7 @@ Open `http://localhost:3000` in your browser.
 
 ---
 
-## 📄 License & Team
+## License & Team
 
 Built with ❤️ by **Lovejeet Singh** ([@z-lovejeet](https://github.com/z-lovejeet)).  
 Licensed under the [MIT License](LICENSE).
